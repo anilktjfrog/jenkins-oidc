@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kid": "jfrog-oidc",
+      "kty": "RSA",
+      "alg": "RS256",
+      "use": "sig",
+      "n": "sPnMmZhuxUBjRPkYD66dJGftgy7JgXA13uIHjnbiiF8xzx5UW2eygMrPXgY5g22BmEYdzlVrcp1ju-KReMKf-8KW6g16NhGqbYZi5jyVLK3wfLsYuuViGvpDTimBv6VuTEB8536belmulOm-A9L8V_6EDFkcxZMJdQgXl2UJXww3W7c7nHQ5Mqt_o1y1ljiI133jURM-qwztDVGA_SpMZlAhn4ujexUwy6hrQZldHiuLTU-xOE72xtX0zx6Uma5lNjxbqqKWR-wIEQuf9of_IkolGeoIyZU4H99oWx7iHbwyXFcEGX-mh9iEranfto0e_e2m4aakg7V12lh87bEQlw",
+      "e": "AQAB"
+    }
+  ]
+}
