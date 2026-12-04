@@ -1,11 +1,11 @@
 {
   "keys": [
     {
-      "kid": "jfrog-oidc",
+      "kid": "jfrog-frogbot-oidc",
       "kty": "RSA",
       "alg": "RS256",
       "use": "sig",
-      "n": "xitOjnwAZYeTFjIuT9OktglZgFV3MCj5-pN-A-75-8OqsoNQWaJv6wQcGGfGZ9iwN_lbzsBwyANssxadKeH0IO7FJhigEY_z0-X1K3rupBS14y_oJyWm7nNPW4gjte3xU_cfhLt8Dctb4BV2CA3t8YIqXFssYuVbuK59N-PgFROKK_WklNZcOo7JJrUhMgQJ3PyXzMeRmGLre-wz1m9DZxLeuEkN15jIZmp4heDTr1SlBYh9wjv45xxyCx62e17dDQbEofF9JgP-v9Eq-uVZfa8qkeb_IyGPFGJwoz4rT9T7NGmWXDYc7xMzNMn7hrPYh5SZHV1fTxsp6PeDS0gUXw",
+      "n": "jILbH9VSN7XuW6f0gxAhkvPwrHAP6yUA2guSolWdn1cW3L_S5zbHB3XNJVa555EnGrCbu8HXxi64ryd--QlnPq1XfPLTJdsZsKPU8UPrsI7w2XPSsWfSgWnWQvcAkoS_r2bkuiGyghALFenCzWMGrjHpbxpaeKDGfz5fkYL9NYlSMzOQk5gjBY3bb2lPlq9_KM4tBjsyPWEWAu0JfFjB6J_xupSN2araaGCj5kRyEItlgk2AWdI86B4vYMwwRVTiXA1CJktuuKoxzOdx13Rqd_eErcCT_bRkopx_nkbq3RL7bqc-4FaitRIZvjVzir4JsvKC9DYN1IBpwST2dv7k6w",
       "e": "AQAB"
     }
   ]
